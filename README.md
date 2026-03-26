@@ -14,9 +14,6 @@ This is a web application that allows users to search for a city and view its cu
 
 ## Screenshot of Output
 
-(Add your screenshot here)
-
-Example:
 ![Screenshot](screenshot.png)
 
 ## API Used
