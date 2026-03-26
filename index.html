@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather & Map App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cloud one"></div>
+    <div class="container">
+        <h1>Weather & Location Tracker</h1>
+        
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name (e.g. Davao)">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div id="error-message" class="hidden">City not found. Please try again.</div>
+
+        <div class="display-section">
+            <div id="weatherResult" class="weather-card">
+                <h3>Weather Details</h3>
+                <p id="cityName">City: --</p>
+                <p id="temp">Temperature: --</p>
+                <p id="desc">Description: --</p>
+            </div>
+
+            <div id="map"></div>
+        </div>
+    </div>
+   
+    <div class="cloud two"></div>
+
+    <script src="script.js"></script>
+    
+<script async src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDC7jJfgpwDI4SU8CmxD3OUsgIJ_OXpnl8&callback=initMap"></script>
+</body>
+</html>
